@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>mimmy'sbrand</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #fff0f5;
+    }
+
+    header {
+      background: #ff69b4;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    header input {
+      padding: 10px;
+      width: 80%;
+      max-width: 400px;
+      border: none;
+      border-radius: 5px;
+    }
+
+    #products {
+      padding: 20px;
+    }
+
+    .product {
+      background: white;
+      padding: 15px;
+      margin-bottom: 10px;
+      border-radius: 8px;
+    }
+
+    .product button {
+      background: #ff69b4;
+      color: white;
+      border: none;
+      padding: 10px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .payment {
+      background: #ffe4ec;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .payment button {
+      background: #ff1493;
+      color: white;
+      border: none;
+      padding: 12px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .chat {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+    }
+
+    .chat a {
+      background: #25d366;
+      color: white;
+      padding: 12px 18px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    footer {
+      text-align: center;
+      padding: 10px;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>mimmy'sbrand</h1>
+  <p>Beauty & Women's Products</p>
+  <input type="text" id="search" placeholder="Search products..." onkeyup="searchProduct()">
+</header>
+
+<section id="products">
+  <div class="product" data-name="lipstick makeup">
+    <h3>Lipstick</h3>
+    <button onclick="order('Lipstick')">Order Now</button>
+  </div>
+
+  <div class="product" data-name="hair clip accessory">
+    <h3>Hair Clip</h3>
+    <button onclick="order('Hair Clip')">Order Now</button>
+  </div>
+
+  <div class="product" data-name="makeup brush">
+    <h3>Makeup Brush</h3>
+    <button onclick="order('Makeup Brush')">Order Now</button>
+  </div>
+</section>
+
+<section class="payment">
+  <h2>Advance
